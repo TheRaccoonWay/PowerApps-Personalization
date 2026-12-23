@@ -167,7 +167,7 @@ Das Tool ist eine einzelne HTML-Datei mit eingebettetem JavaScript. Die Biblioth
 
 ## Kontakt
 
-Fragen, Fehler und Ideen gern über Issues in diesem Repository oder per Mail an daniela@theraccoonway.de.
+Fragen, Fehler und Ideen gern über Issues in diesem Repository oder per Mail an hello@the-raccoon-way.de.
 
 ## Lizenz und Danksagung
 
